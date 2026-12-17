@@ -1,63 +1,139 @@
 <!doctype html>
 <html lang="zh-Hant-TW">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="知蕉｜把一根香蕉，變成一場知識的發芽。台灣農產品品牌概念網站。" />
-  <title>知蕉｜讓知識發芽的香蕉品牌</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-  <header class="site-header">
-    <a class="brand-mark" href="#top" aria-label="知蕉首頁"><span>知</span>蕉</a>
-    <button class="menu-toggle" aria-label="開啟選單" aria-expanded="false">☰</button>
-    <nav class="main-nav" aria-label="主要選單">
-      <a href="#about">關於知蕉</a>
-      <a href="#product">一蕉一知</a>
-      <a href="#lab">知識實驗室</a>
-      <a class="nav-cta" href="#quiz">開始小測驗 ↗</a>
-    </nav>
-  </header>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="天蕉：以香蕉為起點，清理冗餘，讓思考重新上線。" />
+    <title>天蕉｜讓思考重新上線</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="style-fix.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="天蕉首頁"><span>天蕉</span><small>THINK BANANA</small></a>
+      <nav aria-label="主要導覽">
+        <a href="#about">關於天蕉</a>
+        <a href="#knowledge">知識切片</a>
+        <a href="#questions">問題圖譜</a>
+        <a href="#virtual-farm">360° 虛擬蕉園</a>
+        <a href="#experience-space">天蕉選物店</a>
+        <a href="#map">知識地圖</a>
+        <a href="#community">知識社群</a>
+        <a href="#lab">思考實驗室</a>
+      </nav>
+      <a class="header-cta" href="#lab">加入討論 <span aria-hidden="true">↗</span></a>
+    </header>
 
-  <main id="top">
-    <section class="hero section-shell">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="dot"></span> 知識，從一口開始</p>
-        <h1>讓知識<br /><em>發芽。</em></h1>
-        <p class="hero-lede">我們相信，一根香蕉不只是果實，也可以是打開思考的入口。知蕉，把日常的滋味，和跨越學科的好奇心放在一起。</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#product">認識這一蕉 <span>↘</span></a>
-          <a class="text-link" href="#lab">進入知識實驗室 <span>→</span></a>
+    <main id="top">
+      <section class="hero section-shell">
+        <div class="hero-copy">
+          <p class="eyebrow">01 / A BANANA-BASED BRAND STUDY</p>
+          <h1>清理冗餘，<br /><em>讓思考重新上線。</em></h1>
+          <p class="hero-text">天蕉從一種日常水果出發，邀請你把習以為常拆開來看：一口香蕉，一個問題，一次更清楚的思考。</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#knowledge">開始閱讀 <span>↓</span></a>
+            <a class="text-link" href="#about">認識這個品牌 <span>→</span></a>
+          </div>
         </div>
-        <div class="hero-note"><strong>01</strong><span>一個農產品品牌<br />也是一個思考的起點</span></div>
-      </div>
-      <div class="hero-art" aria-label="知蕉 AI 生成香蕉主視覺">
-        <img src="assets/zhijiao-hero.png" alt="清新綠色背景中的香蕉、書本與知識圖像" style="width:100%;height:100%;object-fit:cover;" />
-        <div class="art-label label-top">AI 生成主視覺</div><div class="art-label label-bottom">日常 × 好奇</div>
-      </div>
-    </section>
+        <div class="hero-art" aria-label="香蕉品牌主視覺佔位插畫">
+          <div class="art-grid"></div>
+          <div class="banana-shape banana-one"></div>
+          <div class="banana-shape banana-two"></div>
+          <div class="banana-shape banana-three"></div>
+          <div class="art-label">VISUAL<br />PLACEHOLDER<br /><small>可替換為產品照／AI 吉祥物</small></div>
+          <span class="orbit orbit-one"></span><span class="orbit orbit-two"></span>
+        </div>
+      </section>
 
-    <section class="ticker" aria-label="品牌宣言"><div>討論知識　/　傳播知識　/　熱愛知識　/　不分國界、性別、專業與年齡　/　</div></section>
+      <section class="ticker" aria-label="品牌關鍵字">
+        <div>知識不分國界・性別・專業・年齡</div><div>CURIOUS BY NATURE</div><div>今天也重新思考</div>
+      </section>
 
-    <section class="intro section-shell" id="about">
-      <div class="section-heading"><p class="eyebrow">/ ABOUT ZHI-JIAO</p><h2>一蕉一世界，<br /><span>一口一個新問題。</span></h2></div>
-      <div class="intro-copy"><p>「知蕉」的名字，來自「知道」與「香蕉」的相遇。我們想做的，不只是介紹一項農產品，而是把知識帶回生活裡——讓物理、化學、文史哲與每個人的好奇心，都有可以相遇的地方。</p><p class="small-copy">給大學生、給文史哲與理工學生，也給每一個還願意問「為什麼？」的人。</p></div>
-    </section>
+      <section class="about section-shell" id="about">
+        <div class="section-intro"><p class="eyebrow">02 / WHY 天蕉</p><h2>不是把答案<br /><span>塞進腦袋。</span></h2></div>
+        <div class="about-content"><p class="lead">而是先把不必要的雜訊拿掉，留一點空間給真正重要的問題。</p><p>「天蕉」取香蕉的清爽日常，接上對知識的好奇心。品牌不替你下結論，而是提供一個乾淨、可靠、允許提問的入口。</p><div class="audience-tags"><span>文青觀察者</span><span>理科實驗派</span><span>大學生思考中</span></div></div>
+      </section>
 
-    <section class="product-section section-shell" id="product">
-      <div class="product-visual"><div class="product-card"><img src="assets/zhijiao-hero.png" alt="知蕉香蕉品牌主視覺" style="width:100%;height:100%;object-fit:cover;" /><span class="image-placeholder">AI 生成產品主視覺<br /><small>知識與香蕉的相遇</small></span><span class="card-stamp">ZJ<br /><small>KNOWLEDGE<br />FRUIT</small></span></div></div>
-      <div class="product-info"><p class="eyebrow">/ THE EVERYDAY FRUIT</p><h2>先認識<br /><em>這一蕉。</em></h2><p>香蕉是我們熟悉的日常水果，也是知蕉故事的起點。這裡只談看得見、查得到的事，不捏造產地、營養功效或認證。</p><div class="fact-tabs" role="tablist" aria-label="香蕉特色資訊"><button class="fact-tab active" data-fact="0" role="tab">01 外觀</button><button class="fact-tab" data-fact="1" role="tab">02 熟度</button><button class="fact-tab" data-fact="2" role="tab">03 思考</button></div><div class="fact-panel" id="fact-panel"><strong>外觀，是自然的筆跡。</strong><p>香蕉有長條形的果實與彎曲的外觀；不同品種和生長條件，外觀可能有所差異。</p></div></div>
-    </section>
+      <section class="knowledge section-shell" id="knowledge">
+        <div class="section-heading"><div><p class="eyebrow">03 / KNOWLEDGE SLICES</p><h2>把香蕉放到<br /><em>知識顯微鏡下。</em></h2></div><p class="section-note">不捏造產地、不誇大功效。從可查證的觀察開始，讓討論有根據。</p></div>
+        <div class="cards">
+          <article class="info-card"><div class="card-index">A / 01</div><h3>它是什麼？</h3><p>香蕉是芭蕉科、芭蕉屬的植物。日常吃到的香蕉通常是經過栽培與選育的品種，不是樹上的「樹生水果」；它的莖其實是由葉鞘層層包疊形成。</p><button class="detail-toggle" data-target="detail-1" aria-expanded="false">展開植物學筆記 <span>＋</span></button><div class="detail" id="detail-1">植物學上，香蕉常被視為大型草本植物。這個分類提醒我們：生活用語與科學分類，可能不是同一套系統。</div></article>
+          <article class="info-card accent-card"><div class="card-index">B / 02</div><h3>熟成是一場變化</h3><p>香蕉成熟時，果皮顏色與果肉質地會改變。這是觀察食品在時間中變化的好例子，也能延伸到酵素、細胞壁與保存條件的討論。</p><button class="detail-toggle" data-target="detail-2" aria-expanded="false">展開食品科學筆記 <span>＋</span></button><div class="detail" id="detail-2">不同品種、溫度與保存方式都會影響熟成速度。這裡不替特定產地或商品做推論，實際資料應以來源標示為準。</div></article>
+          <article class="info-card"><div class="card-index">C / 03</div><h3>營養，先看標示</h3><p>香蕉可作為日常飲食的一部分，但實際營養組成會受到品種、大小與成熟度影響。天蕉不以單一食物宣稱醫療或保健效果。</p><button class="detail-toggle" data-target="detail-3" aria-expanded="false">展開閱讀原則 <span>＋</span></button><div class="detail" id="detail-3">想比較營養資訊時，優先查看臺灣食品營養成分資料庫或產品包裝標示，並注意資料的單位與份量。</div></article>
+        </div>
+      </section>
 
-    <section class="lab-section" id="lab"><div class="section-shell lab-inner"><div><p class="eyebrow">/ KNOWLEDGE LAB</p><h2>吃一口，<br />然後問一個問題。</h2><p>知蕉還是一個小小的討論平台。從一根香蕉出發，把你想知道的事情留下來，讓下一個人接著思考。</p><a class="button button-light" href="#quiz">用問題交換問題 <span>↘</span></a></div><div class="question-wall"><span class="pin pin-1">香蕉為什麼會彎？</span><span class="pin pin-2">熟成是化學變化嗎？</span><span class="pin pin-3">日常也能做科學嗎？</span><span class="pin pin-4">知識一定要很難嗎？</span><span class="wall-plus">＋</span></div></div></section>
+      <section class="question-atlas section-shell" id="questions">
+        <div class="section-heading"><div><p class="eyebrow">04 / QUESTION ATLAS</p><h2>問題不只一種<br /><em>問法。</em></h2></div><p class="section-note">先觀察，再拆假設；先找證據，再想反例。好的問題不是縮小視野，而是讓視野有更多入口。</p></div>
+        <div class="question-toolbar" role="toolbar" aria-label="問題分類"><button class="question-filter active" data-filter="all">全部</button><button class="question-filter" data-filter="observe">觀察</button><button class="question-filter" data-filter="assume">假設</button><button class="question-filter" data-filter="evidence">證據</button><button class="question-filter" data-filter="system">系統</button></div>
+        <div class="question-grid">
+          <article class="question-card" data-kind="observe"><span class="question-kind">觀察 OBSERVE</span><h3>我實際看見了什麼？</h3><p>香蕉皮的顏色、斑點與果肉質地，哪些是描述，哪些已經是我的判斷？</p><button class="question-more" data-question="觀察">換一個觀察角度　→</button></article>
+          <article class="question-card" data-kind="assume"><span class="question-kind">假設 ASSUME</span><h3>這個問題藏了什麼前提？</h3><p>當我問「為什麼香蕉會彎」，是否已經假設所有香蕉都會以同一種方式彎曲？</p><button class="question-more" data-question="假設">檢查問題前提　→</button></article>
+          <article class="question-card" data-kind="evidence"><span class="question-kind">證據 EVIDENCE</span><h3>什麼資料能支持或推翻它？</h3><p>是一次觀察、可靠的研究，還是很多人重複轉述的說法？證據的品質也要被問。</p><button class="question-more" data-question="證據">找出證據標準　→</button></article>
+          <article class="question-card" data-kind="system"><span class="question-kind">系統 SYSTEM</span><h3>還有誰、什麼條件被漏掉？</h3><p>品種、溫度、保存方式、採收與運輸，都可能改變我們對同一根香蕉的描述。</p><button class="question-more" data-question="系統">擴大問題邊界　→</button></article>
+        </div>
+        <div class="question-response" id="question-response" aria-live="polite">選一張卡片，讓同一個主題長出更多問題。</div>
+      </section>
 
-    <section class="quiz-section section-shell" id="quiz"><div class="quiz-intro"><p class="eyebrow">/ FIND YOUR ZHI-JIAO</p><h2>你是哪一種<br /><em>知識旅人？</em></h2><p>回答三題，看看今天的你，會從哪個角度打開一根香蕉。</p></div><div class="quiz-box"><div class="progress" aria-label="測驗進度"><span class="progress-bar"></span></div><p class="quiz-count">問題 <span id="question-number">1</span> / 3</p><h3 id="question-text">你拿起一根香蕉時，最先注意到什麼？</h3><div class="answers" id="answers"></div><div class="quiz-result" id="quiz-result" hidden></div></div></section>
-  </main>
+      <section class="mascot section-shell"><div class="mascot-visual"><div class="mascot-face"><span class="eye left"></span><span class="eye right"></span><span class="mouth"></span><span class="glasses"></span></div><p>AI 吉祥物佔位區<br /><small>可替換為你的生成角色素材</small></p></div><div class="mascot-copy"><p class="eyebrow">05 / THE THINKING BANANA</p><h2>一根香蕉，<br /><em>一個值得拆開的問題。</em></h2><p>目前尚未提供產品照片或 AI 生成素材，因此先以 CSS 視覺建立版面比例。加入素材後，可放入 `assets/` 資料夾並替換這個區塊。</p><a class="text-link" href="#lab">去思考實驗室 <span>→</span></a></div></section>
 
-  <footer class="site-footer"><div class="section-shell footer-inner"><a class="brand-mark" href="#top"><span>知</span>蕉</a><p>讓知識發芽，從日常開始。</p><p class="footer-meta">學生品牌概念網站　© 2026 知蕉</p></div></footer>
-  <script src="script.js"></script>
-</body>
+      <section class="virtual-farm section-shell" id="virtual-farm">
+        <div class="section-heading"><div><p class="eyebrow">VIRTUAL PANORAMA / CONCEPT</p><h2>走進一座<br /><em>想像中的蕉園。</em></h2></div><p class="section-note">拖曳或滑動畫面探索 360° 全景。此場景為 AI 生成的虛構情境示意，並非真實農場照片。</p></div>
+        <div class="panorama-frame" id="panorama-frame"><img class="panorama-fallback" id="panorama-fallback" src="assets/banana-grove-360.png" alt="香蕉樹成列的 AI 生成蕉園全景示意" /><canvas id="farm-panorama" tabindex="0" aria-label="可拖曳探索的香蕉園 360 度全景；也可用方向鍵旋轉、加減鍵縮放" role="img"></canvas><div class="panorama-loading" id="panorama-status" aria-live="polite" hidden>正在啟動 360° 全景檢視……</div><div class="panorama-controls"><button type="button" id="panorama-reset" aria-label="重設全景視角">重設視角 ↺</button><span>拖曳／觸控旋轉</span></div></div>
+        <p class="panorama-disclosure">AI 生成的虛構場景示意｜不代表實際產地、農場或生產者</p>
+      </section>
+
+      <section class="experience-space section-shell" id="experience-space">
+        <div class="section-heading"><div><p class="eyebrow">TIANJIAO SELECT SHOP</p><h2>逛逛天蕉選物店，<br /><em>挑一件，也挑一個問題。</em></h2></div><p class="section-note">看看三款知識商品，再選一件打開相關問題。概念選物袋不含價格或結帳功能。</p></div>
+        <div class="space-showcase">
+          <figure class="space-visual"><img src="assets/product-store-concept.png" alt="天蕉知識選物店概念：入口、兩側貨架、中央商品桌、服務櫃台與問題卡體驗" /><figcaption>AI 生成的選物店概念圖｜非實際店面，包裝細節以實際商品為準</figcaption></figure>
+          <div class="experience-panel">
+            <div class="shop-panel-heading"><div><p class="eyebrow">01 / SHOP THE COLLECTION</p><h3>本店選物</h3></div><button type="button" id="bag-toggle" class="bag-toggle" aria-expanded="false" aria-controls="bag-panel">選物袋 <span id="bag-count">0</span></button></div>
+            <div class="product-selector" role="group" aria-label="選擇一項展示商品">
+              <button class="product-choice active" type="button" data-product="chips" aria-pressed="true">知識香蕉片</button>
+              <button class="product-choice" type="button" data-product="pineapple" aria-pressed="false">教育型鳳梨酥盒</button>
+              <button class="product-choice" type="button" data-product="coaster" aria-pressed="false">知識軟木杯墊</button>
+            </div>
+            <div id="bag-panel" class="bag-panel" hidden aria-live="polite"><p>選物袋目前是空的，先逛逛商品吧。</p></div>
+            <article class="selected-product" aria-live="polite"><span class="product-index" id="product-index">ITEM 01</span><h4 id="product-title">知識香蕉片</h4><p id="product-copy">以香蕉為入口，把知識圖解帶進日常零食。</p><button id="add-to-bag" class="add-to-bag" type="button">放入選物袋 <span aria-hidden="true">＋</span></button></article>
+            <div class="thought-prompt"><div><span class="eyebrow">OPEN A QUESTION</span><p id="product-question">香蕉為什麼會彎？先描述你觀察到的形狀，再想想有哪些可能原因。</p></div><button id="draw-question" class="draw-question" type="button">再抽一題 <span aria-hidden="true">↻</span></button></div>
+            <form id="visitor-note-form" class="visitor-note-form"><label for="visitor-note">把你的想法留下來</label><textarea id="visitor-note" rows="3" maxlength="240" placeholder="寫下一句觀察、假設，或想繼續追問的事……"></textarea><div class="visitor-form-bottom"><span id="visitor-note-count">0 / 240</span><button class="button button-yellow" type="submit">保存想法 <span aria-hidden="true">＋</span></button></div><p id="visitor-note-status" class="form-status" aria-live="polite"></p></form>
+            <p class="local-only-note">想法只保存在這台裝置的瀏覽器，不會傳送到伺服器。</p>
+            <div id="visitor-note-list" class="visitor-note-list" aria-live="polite"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="knowledge-map section-shell" id="map">
+        <div class="section-heading"><div><p class="eyebrow">06 / KNOWLEDGE MAP</p><h2>知識很多，<br /><em>先決定讀多少。</em></h2></div><p class="section-note">把知識分層、歸檔，再選適合現在的閱讀劑量。你可以從一分鐘摘要開始，也可以一路深入。</p></div>
+        <div class="map-layout"><div class="map-nav" role="tablist" aria-label="知識分類"><button class="map-tab active" data-map="plant">植物與分類</button><button class="map-tab" data-map="food">食品與熟成</button><button class="map-tab" data-map="method">研究與查證</button></div><div class="map-content"><div class="dose-label">CURRENT FILE / <span id="map-dose">1 分鐘摘要</span></div><h3 id="map-title">植物與分類</h3><p id="map-text">先知道香蕉屬於芭蕉科、芭蕉屬，並理解日常名稱與科學分類不一定重疊。這一層適合快速建立共同語言。</p><div class="dose-switcher"><button class="dose active" data-dose="short">1 分鐘</button><button class="dose" data-dose="medium">5 分鐘</button><button class="dose" data-dose="deep">深入查證</button></div><p class="map-tip" id="map-tip">適合：剛接觸主題、需要先抓住關鍵詞的人。</p></div></div>
+      </section>
+
+      <section class="community section-shell" id="community">
+        <div class="section-heading"><div><p class="eyebrow">07 / COMMUNITY ARCHIVE</p><h2>讓思考重新上線，<br /><em>也讓知識留下來。</em></h2></div><p class="section-note">天蕉不是知識終點，而是一個整理、查證、分享與回看的入口。先從一張小小的知識卡開始。</p></div>
+        <div class="community-layout">
+          <div class="community-intro">
+            <div class="community-mark">天<br />蕉</div>
+            <h3>一起把零散的好問題，收納成可回看的知識。</h3>
+            <p>你可以留下觀察、定義、資料來源或尚未解開的疑問。發布前請先分清楚「我知道什麼」與「我推測什麼」，並尊重原作者與資料來源。</p>
+            <a class="wiki-link" href="https://zh.wikipedia.org/zh-tw/" target="_blank" rel="noopener">前往繁體中文維基百科 ↗</a>
+          </div>
+          <div class="archive-panel">
+            <div class="archive-panel-head"><span>LOCAL KNOWLEDGE ARCHIVE</span><small id="archive-count">0 張本機卡片</small></div>
+            <form id="archive-form">
+              <label for="archive-title">卡片標題</label><input id="archive-title" required maxlength="42" placeholder="例如：香蕉的學名與日常稱呼" />
+              <div class="archive-form-row"><div><label for="archive-type">知識類型</label><select id="archive-type"><option value="觀察">觀察</option><option value="定義">定義</option><option value="來源">來源</option><option value="疑問">疑問</option></select></div><div><label for="archive-source">資料連結（選填）</label><input id="archive-source" type="url" placeholder="https://…" /></div></div>
+              <label for="archive-note">內容</label><textarea id="archive-note" required maxlength="240" rows="4" placeholder="寫下可被其他人理解、查證或繼續追問的內容……"></textarea>
+              <button class="button button-yellow" type="submit">收納這張知識卡 <span>＋</span></button><p class="form-status" id="archive-status" aria-live="polite"></p>
+            </form>
+            <div class="archive-list" id="archive-list" aria-live="polite"><p class="archive-empty">還沒有卡片。成為第一位留下知識的人。</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="lab section-shell" id="lab"><div class="section-heading"><div><p class="eyebrow">08 / THINKING LAB</p><h2>今天，<em>你想拆解什麼？</em></h2></div><p class="section-note">選一個主題，看看天蕉如何把日常問題拉回可討論的尺度。</p></div><div class="lab-grid"><div class="topic-list" role="tablist" aria-label="討論主題"><button class="topic active" data-topic="origin" role="tab" aria-selected="true">01　香蕉為什麼會彎？</button><button class="topic" data-topic="label" role="tab" aria-selected="false">02　「天然」是科學詞嗎？</button><button class="topic" data-topic="taste" role="tab" aria-selected="false">03　好吃可以被測量嗎？</button></div><div class="topic-panel"><p class="panel-label">DISCUSSION PROMPT</p><h3 id="topic-title">香蕉為什麼會彎？</h3><p id="topic-body">這是一個適合從植物生長方向開始的問題。香蕉果實在生長過程中會受到向地性與光照等因素影響，逐步形成彎曲外觀。你會先查哪一個變因？</p><div class="prompt-box"><label for="thought">留下你的第一個假設</label><textarea id="thought" rows="3" placeholder="例如：我想先查成熟過程與果實形狀的關係……"></textarea><button class="button button-yellow" id="submit-thought">送出到本機筆記 <span>↗</span></button><p class="form-status" id="form-status" aria-live="polite"></p></div></div></div></section>
+    </main>
+    <footer><div class="brand"><span>天蕉</span><small>THINK BANANA</small></div><p>一個以香蕉為起點的知識品牌練習。</p><a href="#top">回到頂端 ↑</a></footer>
+  </body>
 </html>
